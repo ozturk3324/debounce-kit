@@ -1,6 +1,6 @@
 [project]
 name = "debounce-kit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Functions for limiting how often a function runs, with immediate and delayed calls."
 requires-python = ">=3.10"
 dependencies = []
